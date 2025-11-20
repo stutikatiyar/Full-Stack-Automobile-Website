@@ -1,0 +1,58 @@
+/* -------------------------------
+   ✅ Tailwind Base Directives
+--------------------------------*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* -------------------------------
+   🌊 Floating Animation (for icons or elements)
+--------------------------------*/
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+/* Hide default calendar icon */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  display: none;
+}
+
+/* Hide default time icon */
+input[type="time"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  display: none;
+}
+:root {
+  --bg: #f9faf9;
+  --bg2: #eef1ee;
+  --text: #111a16;
+}
+
+.dark {
+  --bg: #0d1513;
+  --bg2: #0f1b17;
+  --text: #dfe7e3;
+}
+.input-dark {
+  background: #111a16;
+  color: #dfe7e3;
+  border: 1px solid #1f2a28;
+  padding: 10px;
+  border-radius: 8px;
+  outline: none;
+}
+
+.input-dark:focus {
+  border-color: #88a88c;
+  box-shadow: 0 0 0 2px #88a88c55;
+}
